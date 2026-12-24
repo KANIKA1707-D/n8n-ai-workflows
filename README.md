@@ -23,6 +23,9 @@ Workflow Preview
 ![Workflow Screenshot](MCP_Demo.png)
 ![Workflow Screenshot](RAG.png)
 ![Workflow Screenshot](Student_HelpDesk_Workflow.png)
+![Workflow Screenshot](Email_Automation_Workflow.png)
+![Workflow Screenshot](Own_MCP_Server_workflow.png)
+![Workflow Screenshot](Own_MCP_Server.png)
 
 
 AI Engineering Meme
