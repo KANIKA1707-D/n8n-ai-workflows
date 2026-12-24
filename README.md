@@ -5,13 +5,15 @@ AI Engineering Value Added Course (VAC) workflows, automation assignments, and d
 Workflows Included
 Workflow File | Purpose |
 
-| 1 | `Student_HelpDesk.json` | Fault-tolerant complaint triage with Gemini, duplicate blocking & retry |
-| 2 | `Agentic_RAG.jason` | Automated assignment submission email via Gmail node |
-| 3 | `N8N MCP Demo .json` | retrieve vector data from source |
-| 4 | `RAG-Retrieve WorkFlow.json` | retrieve information from source |
-| 5 | `student research assistant agent.json` | ai assistant for student research|
+| # | File Name | Description |
+| - | --------- | ----------- |
+| 1 | `Student_HelpDesk.json` | Fault-tolerant complaint triage with Gemini, duplicate blocking, validation, retries & error fallback |
+| 2 | `Agentic_RAG.json` | Agentic RAG pipeline — PDF ingestion, Gemini embeddings & vector store indexing (Qdrant / Simple Vector Store) |
+| 3 | `N8N MCP Demo.json` | Model Context Protocol (MCP) client/server demo connecting AI agents to external tools (e.g., GitHub MCP) |
+| 4 | `RAG-Retrieve WorkFlow.json` | RAG retrieval workflow — semantic search over vector store to answer user queries with grounded context |
+| 5 | `student research assistant agent.json` | Tool-enabled AI research assistant using Gemini, Simple Memory & Wikipedia HTTP API |
 
-Screenshots
+Screenshot 
 Workflow Preview
 ![Workflow Screenshot](Help_desk.png)
 ![Workflow Screenshot](Agentic_RAG_Demo().png)
